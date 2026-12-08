@@ -1,4 +1,5 @@
 tap "ddev/ddev"
+tap "dr-kbadawi/ttntfs"
 brew "mas"
 brew 'ddev'
 brew 'mole'
@@ -36,6 +37,7 @@ cask 'phpstorm'
 cask 'sequel-ace'
 cask 'tailscale-app'
 cask 'thunderbird'
+cask 'ttntfs'
 cask 'unifi-identity-endpoint'
 cask 'visual-studio-code'
 cask 'whatsapp'
